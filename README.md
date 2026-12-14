@@ -2,7 +2,7 @@
   <img src="./assets/banner.jpg" alt="Ak1o Banner" width="100%" />
 </p>
 
-<h1 align="center">Ak1o</h1>
+<h1 align="center">AK1O</h1>
 
 <p align="center">
   <sub>Android &amp; Nothing OS Developer · System-level UI, Frosted Glass &amp; Hardware Remapping</sub>
